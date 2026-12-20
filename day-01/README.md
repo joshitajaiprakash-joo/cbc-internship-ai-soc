@@ -1,10 +1,10 @@
 # Day 1: The alert queue
 
-What I built: ...
+What I built:  A Python alert queue program that reads company security alerts and counts them by rule and severity
 
-What it printed: ...
+What it printed: Company name Anna Bakery, Chennai, and 16 alerts: 1 high, 6 medium and 9 low.
 
-What I learned: ...
+What I learned: I learned how to read JSON files, understand security alert fields like time, rule, severity, host and source IP, and identify suspicious activities.
 
 ![output](output_day1.png)
 
