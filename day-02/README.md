@@ -1,10 +1,10 @@
 # Day 2: Triage: what first?
 
-What I built: ...
+What I built: A Python script to score and prioritize security alerts.
 
-What it printed: ...
+What it printed: The top 5 alerts with a score of 17 and a summary showing 5 out of 16 alerts as low-score noise.
 
-What I learned: ...
+What I learned: I learned how to prioritize security alerts using severity, host value and blocklist matches. I would investigate an alert before closing it as a false positive.
 
 ![output](output_day2.png)
 
