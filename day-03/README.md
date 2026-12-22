@@ -1,10 +1,10 @@
 # Day 3: Brute force
 
-What I built: ...
+What I built: A Python program to detect possible brute force attacks by counting failed login attempts from each IP address within a 10-minute window.
 
-What it printed: ...
+What it printed: It identified one suspicious IP address (203.0.113.180) with 30 failed sign-ins in the first window and 10 in the second window.
 
-What I learned: ...
+What I learned: I learned how brute force attacks work, how to identify repeated failed login attempts from one IP address, and how to use a threshold of 5 attempts in 10 minutes to detect suspicious activity. I also learned that reducing the threshold to 3 can generate more alerts
 
 ![output](output_day3.png)
 
