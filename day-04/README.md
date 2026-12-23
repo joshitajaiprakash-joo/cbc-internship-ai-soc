@@ -1,10 +1,10 @@
 # Day 4: Success after failure
 
-What I built: ...
+What I built: A Python program to detect suspicious successful logins after multiple failed login attempts.
 
-What it printed: ...
+What it printed: It detected 1 suspicious login for user bala from IP address 203.0.113.180 after 40 failed attempts.
 
-What I learned: ...
+What I learned: I learned how to identify possible account takeover attempts by checking failed and successful login activities.
 
 ![output](output_day4.png)
 
