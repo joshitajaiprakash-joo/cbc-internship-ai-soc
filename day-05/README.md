@@ -5,6 +5,7 @@ What I built: A Python program to detect SQL injection, XSS and path traversal p
 What it printed: No matching attack requests were detected. Hits per type: none. Total attack requests: 0.
 
 What I learned: Learned how to use regular expressions (re) to identify suspicious web requests and Counter to count attacks by type and IP address. Also learned about SQL injection, XSS and path traversal.
+
 ![output](output_day5.png)
 
 > How: open Day 5 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day5.png (that exact name) so the picture line shows it.
