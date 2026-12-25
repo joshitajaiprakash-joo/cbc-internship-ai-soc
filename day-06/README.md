@@ -1,10 +1,10 @@
 # Day 6: Threat intel
 
-What I built: ...
+What I built: A Python script to match IP addresses in Anna Bakery's logs against a shared blocklist.
 
-What it printed: ...
+What it printed: 243 unique addresses and 1 blocklist match (203.0.113.180).
 
-What I learned: ...
+What I learned: Threat intelligence, blocklists, and how to identify known suspicious IP addresses.
 
 ![output](output_day6.png)
 
