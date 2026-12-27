@@ -1,10 +1,10 @@
 # Day 7: One timeline
 
-What I built: ...
+What I built: Created a Python script to combine authentication, web and firewall logs into one timeline.
 
-What it printed: ...
+What it printed: Printed suspicious events in chronological order, showing timestamps, log types and event details.
 
-What I learned: ...
+What I learned: Learned how to combine different logs, identify suspicious activity and arrange events by time to understand what happened.
 
 ![output](output_day7.png)
 
