@@ -1,10 +1,10 @@
 # Day 8: MITRE ATT&CK
 
-What I built: ...
+What I built: A Python program to map suspicious activities to MITRE ATT&CK IDs.
 
-What it printed: ...
+What it printed: Detected suspicious activities, their MITRE ATT&CK IDs, technique names, and supporting evidence.
 
-What I learned: ...
+What I learned: I learned how to identify common attacker behaviours and map them to MITRE ATT&CK techniques.
 
 ![output](output_day8.png)
 
