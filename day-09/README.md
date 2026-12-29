@@ -1,10 +1,10 @@
 # Day 9: Data leaving the company
 
-What I built: ...
+What I built: A Python program to detect unusual amounts of data leaving Anna Bakery.
 
-What it printed: ...
+What it printed: Displayed the typical data transfer and flagged suspicious data transfers.
 
-What I learned: ...
+What I learned: Data exfiltration means sending data outside an organisation without permission.
 
 ![output](output_day9.png)
 
