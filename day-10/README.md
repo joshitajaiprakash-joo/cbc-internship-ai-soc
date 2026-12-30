@@ -1,10 +1,10 @@
 # Day 10: AI drafts, you verify
 
-What I built: ...
+What I built: An AI incident report generator with a Python verification checker.
 
-What it printed: ...
+What it printed: Generated an incident summary, found 0 wrong items, and caught the fake IP address 10.9.9.9.
 
-What I learned: ...
+What I learned: AI can draft reports, but Python must verify the information using evidence.
 
 ![output](output_day10.png)
 
