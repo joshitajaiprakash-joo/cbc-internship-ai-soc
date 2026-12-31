@@ -1,10 +1,11 @@
 # Day 11: Project: the triage bot spec
 
-What I built: ...
+What I built: Created a specification for the Anna Bakery SOC triage bot
 
-What it printed: ...
+What it printed: Displayed the project specification and summary.
 
-What I learned: ...
+What I learned: Learned about SOC triage bots, detections, incident types and safety rules.
+
 
 ![output](output_day11.png)
 
