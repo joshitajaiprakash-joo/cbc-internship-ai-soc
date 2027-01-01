@@ -1,10 +1,10 @@
 # Day 12: Project: detections + tests
 
-What I built: ...
+What I built: Built a detection program to identify security incidents from logs.
 
-What it printed: ...
+What it printed: All 9 tests passed (9/9).
 
-What I learned: ...
+What I learned: Learned how to detect different attacks and test whether the detection system works correctly, including on a calm day
 
 ![output](output_day12.png)
 
